@@ -5,20 +5,20 @@
 class Lightsage < Formula
   desc "Manage Lightsage visibility, prompts, evals, content, and tasks"
   homepage "https://lightsage.com/docs"
-  version "0.14.1"
+  version "0.14.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lightsagehq/homebrew-tools/releases/download/v0.14.1/lightsage_Darwin_x86_64.tar.gz"
-      sha256 "d86a1f70008b7cc55e9b6659b2c50646198536ac7948d8264607c4b2cf1af10f"
+      url "https://github.com/lightsagehq/homebrew-tools/releases/download/v0.14.2/lightsage_Darwin_x86_64.tar.gz"
+      sha256 "cfa4117da1b16a8052f3f18eacf329f06030e4704f4bea551c9f54f9e876cce7"
 
       def install
         bin.install "lightsage"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lightsagehq/homebrew-tools/releases/download/v0.14.1/lightsage_Darwin_arm64.tar.gz"
-      sha256 "3123ee41bbcc97b4b0b028c6620720baf5f54c5a889387ea0a4af53a91fbd827"
+      url "https://github.com/lightsagehq/homebrew-tools/releases/download/v0.14.2/lightsage_Darwin_arm64.tar.gz"
+      sha256 "fb37d4d14aecfc662a450341a4ddaa273af63dd21798df2f9106903f800c3e42"
 
       def install
         bin.install "lightsage"
@@ -28,15 +28,15 @@ class Lightsage < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/lightsagehq/homebrew-tools/releases/download/v0.14.1/lightsage_Linux_x86_64.tar.gz"
-      sha256 "be18e81d81bd6827af39af4d2ccdcaca9fe1b653222f4064bbea2a1bf8e448e5"
+      url "https://github.com/lightsagehq/homebrew-tools/releases/download/v0.14.2/lightsage_Linux_x86_64.tar.gz"
+      sha256 "cdb5da31019d2d77c798a8b982593526f511e8d8b2f65d11919e58459f2c84a3"
       def install
         bin.install "lightsage"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/lightsagehq/homebrew-tools/releases/download/v0.14.1/lightsage_Linux_arm64.tar.gz"
-      sha256 "0a3d4ccba8dc4d6b1546465539fd464ff029717bc22a8ae3861b00b83e77b3a3"
+      url "https://github.com/lightsagehq/homebrew-tools/releases/download/v0.14.2/lightsage_Linux_arm64.tar.gz"
+      sha256 "71aea245be9aeabeef39c34fa6b11f0a3776a5cefe5b96e7b5edeb07e36d5e56"
       def install
         bin.install "lightsage"
       end
